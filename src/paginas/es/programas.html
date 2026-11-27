@@ -1,32 +1,57 @@
-<header class="phead"><div class="wrap"><p class="eyebrow"><i></i>Programas</p><h1>Un programa a la medida <em>de tu colegio</em>.</h1><p class="lead">Cuatro programas que se combinan según vuestro curso y vuestras horas.</p></div></header>
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="prog-cards">
-<div class="prgc" style="background:#e8eef8"><i style="background:#0B3064"></i><b>Vida adulta</b><span>Sueldo, presupuesto, contratos e impuestos.</span></div>
-<div class="prgc" style="background:#eef2fa"><i style="background:#5574A7"></i><b>Inversión</b><span>Ahorro, riesgo y mercados, con el simulador.</span></div>
-<div class="prgc" style="background:#fff7d6"><i style="background:#F5C518"></i><b>Emprendimiento</b><span>De la idea al plan, con números.</span></div>
-<div class="prgc" style="background:#f1f3f7"><i style="background:#C8D0DD"></i><b>Economía</b><span>El temario, con práctica real.</span></div>
+<header class="phead"><div class="wrap"><p class="eyebrow"><i></i>Programas de educación financiera</p><h1>Un programa a la medida <em>de tu colegio</em>.</h1><p class="lead">Cinco programas de educación financiera para Secundaria. Eliges nivel, edad y duración, y lo adaptamos a tu país.</p></div></header>
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="prog-cards five">
+<div class="prgc" style="background:#f4f6fa"><i style="background:#0B3064"></i><b>Vida adulta</b><span>Sueldo, presupuesto, contratos e impuestos.</span></div>
+<div class="prgc" style="background:#f4f6fa"><i style="background:#5574A7"></i><b>Inversión</b><span>Ahorro, riesgo y mercados, con el simulador.</span></div>
+<div class="prgc" style="background:#f4f6fa"><i style="background:#F5C518"></i><b>Emprendimiento</b><span>De la idea al plan, con números.</span></div>
+<div class="prgc" style="background:#f4f6fa"><i style="background:#8F9EB7"></i><b>Economía</b><span>El temario, con práctica real.</span></div>
+<div class="prgc" style="background:#f4f6fa"><i style="background:#114076"></i><b>General</b><span>Lo esencial de todos, igual en cualquier país.</span></div>
 </div></div></section>
-<!-- ============ 6 · TU COLEGIO ============ -->
+<!-- ============ MONTA TU PROGRAMA ============ -->
 <section class="sec" id="colegio">
   <div class="stage paper" style="padding:clamp(70px,10vh,110px) 0">
     <div class="wrap">
-      
-      <p class="eyebrow"><i></i>Monta tu trimestre</p><h2 class="h2" style="font-size:clamp(2rem,3.6vw,3.4rem)">Elige dónde y cuántas horas.<br><span>El resto lo hacemos nosotros.</span></h2>
-      <div class="presets" id="presets">
-        <button class="preset" data-h="1" data-m="vida"><b>Tutoría</b><small>1 h/semana · Vida adulta</small></button>
-        <button class="preset on" data-h="2" data-m="vida,inv,emp"><b>Materia optativa</b><small>2 h/semana · 3 programas</small></button>
-        <button class="preset" data-h="2" data-m="eco,inv"><b>Asignatura de Economía</b><small>2 h/semana · temario + inversión</small></button>
-        <button class="preset" data-h="2" data-m="emp"><b>Emprendimiento</b><small>2 h/semana · de la idea al plan</small></button>
-      </div>
+      <p class="eyebrow"><i></i>Monta tu programa</p><h2 class="h2" style="font-size:clamp(2rem,3.6vw,3.4rem)">Elige programa, nivel y horas.<br><span>El resto lo hacemos nosotros.</span></h2>
+      <div class="presets" id="presets"><button class="preset" data-m="vida" data-n="ini" data-e="p" data-h="12"><b>Tutoría</b><small>12 h · Vida adulta</small></button><button class="preset on" data-m="inv" data-n="ini" data-e="m" data-h="36"><b>Materia optativa</b><small>36 h · Inversión</small></button><button class="preset" data-m="eco" data-n="ini" data-e="m" data-h="24"><b>Asignatura de Economía</b><small>24 h · Economía</small></button><button class="preset" data-m="inv" data-n="ava" data-e="m" data-h="24"><b>Segundo año</b><small>24 h · Inversión avanzado</small></button></div>
       <div class="prog-ui">
         <div class="ctl">
-          <label>HORAS A LA SEMANA</label><div class="row" id="cHours"><button class="chip" data-v="1">1 h</button><button class="chip on" data-v="2">2 h</button></div>
-          <label>PROGRAMAS</label><div class="mods" id="cMods"></div>
+          <label>PROGRAMA</label><div class="mods" id="cMods"></div>
+          <label>NIVEL</label><div class="row" id="cLevel"><button class="chip on" data-v="ini">Inicial</button><button class="chip" data-v="ava">Avanzado</button></div>
+          <label>EDAD</label><div class="row" id="cAge"><button class="chip" data-v="p">14-15 años</button><button class="chip on" data-v="m">16-17 años</button></div>
+          <label>DURACIÓN</label><div class="row" id="cHours"><button class="chip" data-v="12">12 h</button><button class="chip" data-v="24">24 h</button><button class="chip on" data-v="36">36 h</button></div>
         </div>
-        <div class="calendar"><div class="cal-head"><b id="calT">Primer trimestre</b><span id="calS"></span></div><div class="weeks" id="weeks"></div></div>
+        <div class="calendar"><div class="cal-head"><b id="calT"></b><span id="calS"></span></div><div class="layers" id="layers"></div><p class="cal-note" id="calN"></p><p class="cal-note">Adaptado a tu país: moneda, ejemplos y forma de hablar.</p></div>
       </div>
-      
     </div>
   </div>
 </section>
+
+<!-- ============ LOS CINCO PROGRAMAS (texto) ============ -->
+<section class="sec"><div class="wrap">
+  <div class="split" style="align-items:start">
+    <div><p class="eyebrow"><i></i>Los cinco programas</p><h2 class="h2" style="font-size:clamp(2rem,3.6vw,3.4rem)">Qué aprende tu clase<br><span>en cada uno.</span></h2></div>
+    <div class="prog-list">
+      <h3>Vida adulta</h3><p>Prepara a los alumnos para las primeras decisiones de su vida independiente: entender un sueldo, hacer un presupuesto, leer un contrato antes de firmarlo y saber qué impuestos se pagan y para qué sirven. Cada tema parte de una situación real, como su primer trabajo o su primer piso, y se practica con retos.</p>
+      <h3>Inversión</h3><p>Enseña a ahorrar con un objetivo, a entender la relación entre riesgo y rentabilidad y a saber cómo funcionan los mercados. Los alumnos lo ponen en práctica en el simulador de inversión con monedas virtuales: deciden, ven qué pasa y aprenden de sus errores sin arriesgar dinero real.</p>
+      <h3>Emprendimiento</h3><p>Lleva a los alumnos de una idea de negocio a un plan con números: a quién se vende, cuánto cuesta, a qué precio y cuándo empieza a ganar dinero. Encaja en los proyectos de emprendimiento del centro.</p>
+      <h3>Economía</h3><p>Cubre el temario de la asignatura de Economía con práctica real. Cada concepto se trabaja con retos y casos, para que el alumno lo aplique en lugar de memorizar definiciones.</p>
+      <h3>General</h3><p>Reúne lo esencial de los otros cuatro en una sola versión, igual en cualquier país, edad y centro. Es la puerta de entrada más sencilla a la educación financiera.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ PREGUNTAS (programas) ============ -->
+<section class="sec"><div class="wrap">
+  <div class="split" style="align-items:start">
+    <div><p class="eyebrow"><i></i>Preguntas frecuentes</p><h2 class="h2" style="font-size:clamp(2rem,3.6vw,3.4rem)">Cómo se monta<br><span>un programa.</span></h2></div>
+    <div class="faq">
+      <details><summary>¿Para qué edades son los programas?</summary><p>Para alumnos de Secundaria de 14 a 17 años. El nivel Inicial tiene versión para 14-15 años y para 16-17 años. El nivel Avanzado, pensado como segundo año, es para 16-17 años.</p></details>
+      <details><summary>¿Qué diferencia hay entre Inicial y Avanzado?</summary><p>El nivel Inicial empieza de cero y no da nada por sabido. El Avanzado es un segundo año para los alumnos que ya hicieron el Inicial: profundiza en los mismos temas y añade otros nuevos.</p></details>
+      <details><summary>¿Cambia el contenido según la edad?</summary><p>Cambia el ritmo, no lo que se aprende. Los alumnos de 16-17 años hacen más píldoras por clase que los de 14-15, así que avanzan más rápido por el mismo programa.</p></details>
+      <details><summary>¿Cómo funcionan las 12, 24 y 36 horas?</summary><p>Las horas se suman por capas. Con 12 horas se trabaja lo esencial del programa; con 24 se añade una ampliación, y con 36, una profundización. Así el programa encaja en una tutoría, una optativa o la asignatura de Economía.</p></details>
+      <details><summary>¿Sirve para colegios fuera de España?</summary><p>Sí. Cada programa se adapta al país del colegio: moneda, ejemplos y forma de hablar. El programa General es igual en todos los países.</p></details>
+      <details><summary>¿Tiene que ser experto en finanzas el profesor?</summary><p>No. La plataforma puede explicar la teoría por sí sola, y el profesor decide si da él la clase y usa Finomik solo para las actividades.</p></details>
+    </div>
+  </div>
+</div></section>
 
 <section class="sec"><div class="stage navy dark cta-band"><h2>Que decidan<br>con <em>criterio</em>.</h2><p>Te enseñamos Finomik en 20 minutos, con un caso de tu colegio.</p><div class="ctas"><a class="btn btn-gold" href="{{url:demo}}">Pide una demo</a><a class="btn btn-ghost" href="{{url:porque}}">Por qué Finomik</a></div></div></section>

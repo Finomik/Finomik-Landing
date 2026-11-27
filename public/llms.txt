@@ -4,37 +4,55 @@
 
 ## Páginas principales (español)
 
-- [Finomik · Educación financiera para colegios](https://finomik.com/): Finomik prepara a tus alumnos para las decisiones de la vida adulta con retos, simulación e IA. Y tú lo ves todo desde tu panel.
-- [Para alumnos · Finomik](https://finomik.com/alumnos): Así aprenden tus alumnos en Finomik: su camino, píldoras, retos, simulador de inversión, actualidad y avatar. Con Finny, su tutor con IA.
-- [Para profesores · Finomik](https://finomik.com/profesores): Da tú la clase o deja que Finomik explique. Sigue a cada alumno, decide qué contenido ve tu clase, escribe mensajes y descarga exámenes en Word.
-- [Programas · Finomik](https://finomik.com/programas): Cuatro programas de educación financiera para Secundaria (Vida adulta, Inversión, Emprendimiento y Economía) que se adaptan a vuestras horas.
-- [Por qué Finomik · Educación financiera para colegios](https://finomik.com/por-que-finomik): Por qué la educación financiera importa en el colegio y en qué se diferencia Finomik de un libro de texto, una charla o una app.
-- [Pide una demo · Finomik](https://finomik.com/demo): Te enseñamos Finomik en 20 minutos con un caso de tu colegio. Sin compromiso.
-- [Finomik para entidades financieras](https://finomik.com/bancos): Finomik integra la educación financiera en la relación entre el banco y sus clientes: clientes mejor educados, decisiones más sólidas.
-- [Sobre nosotros · Finomik](https://finomik.com/sobre-nosotros): Finomik es una plataforma de educación financiera para colegios. Enseñamos a decidir.
+- [Plataforma de educación financiera para colegios · Finomik](https://www.finomik.com/): Finomik prepara a tus alumnos para las decisiones de la vida adulta con retos, simulación e IA. Y tú lo ves todo desde tu panel.
+- [Educación financiera para alumnos de Secundaria · Finomik](https://www.finomik.com/alumnos): Así aprenden tus alumnos en Finomik: su camino, píldoras, retos, simulador de inversión, actualidad y avatar. Con Finny, su tutor con IA.
+- [Educación financiera en clase, para profesores · Finomik](https://www.finomik.com/profesores): Da tú la clase o deja que Finomik explique. Sigue a cada alumno, decide qué contenido ve tu clase y descarga exámenes en Word.
+- [Programas de educación financiera para Secundaria · Finomik](https://www.finomik.com/programas): Cinco programas de educación financiera para Secundaria (Vida adulta, Inversión, Emprendimiento, Economía y General), de 12, 24 o 36 horas, adaptados a tu país.
+- [Por qué educación financiera en el colegio · Finomik](https://www.finomik.com/por-que-finomik): Por qué la educación financiera importa en el colegio y en qué se diferencia Finomik de un libro de texto, una charla o una app.
+- [Pide una demo de educación financiera · Finomik](https://www.finomik.com/demo): Te enseñamos Finomik en 20 minutos con un caso de tu colegio. Sin compromiso.
+- [Finomik para entidades financieras](https://www.finomik.com/bancos): Finomik integra la educación financiera en la relación entre el banco y sus clientes: clientes mejor educados, decisiones más sólidas.
+- [Quiénes somos: el equipo de Finomik](https://www.finomik.com/sobre-nosotros): Quiénes somos, nuestra historia, misión y visión. Finomik nació para que ningún joven llegue a la vida adulta sin saber decidir sobre su dinero.
 
 ## Main pages (English)
 
-- [Finomik · Financial education for schools](https://finomik.com/en): Finomik prepares your students for the decisions of adult life with challenges, simulation and AI. And you see it all from your dashboard.
-- [For students · Finomik](https://finomik.com/en/students): How your students learn with Finomik: their path, short lessons, challenges, investment simulator, news and avatar. With Finny, their AI tutor.
-- [For teachers · Finomik](https://finomik.com/en/teachers): Teach the class yourself or let Finomik explain. Track every student, decide what your class sees, send messages and download exams in Word.
-- [Programmes · Finomik](https://finomik.com/en/programmes): Four financial education programmes for secondary schools (Adult life, Investing, Entrepreneurship and Economics) that fit your timetable.
-- [Why Finomik · Financial education for schools](https://finomik.com/en/why-finomik): Why financial education matters at school, and how Finomik differs from a textbook, a one-off talk or an app.
-- [Book a demo · Finomik](https://finomik.com/en/demo): We'll show you Finomik in 20 minutes with a case from your school. No commitment.
+- [Financial education platform for schools · Finomik](https://www.finomik.com/en): Finomik prepares your students for the decisions of adult life with challenges, simulation and AI. And you see it all from your dashboard.
+- [Financial education for secondary students · Finomik](https://www.finomik.com/en/students): How your students learn with Finomik: their path, short lessons, challenges, investment simulator, news and avatar. With Finny, their AI tutor.
+- [Teach financial education in class · Finomik](https://www.finomik.com/en/teachers): Teach the class yourself or let Finomik explain. Track every student, decide what your class sees and download exams in Word.
+- [Financial education programmes for schools · Finomik](https://www.finomik.com/en/programmes): Five financial education programmes for secondary schools (Adult life, Investing, Entrepreneurship, Economics and General), of 12, 24 or 36 hours.
+- [Why financial education at school · Finomik](https://www.finomik.com/en/why-finomik): Why financial education matters at school, and how Finomik differs from a textbook, a one-off talk or an app.
+- [Book a financial education demo · Finomik](https://www.finomik.com/en/demo): We'll show you Finomik in 20 minutes with a case from your school. No commitment.
 
 ## Blog
 
-- [Estrenamos web: así es la nueva cara de Finomik](https://finomik.com/blog/nueva-web-finomik)
-- [Casi la mitad de los adultos no podría afrontar un imprevisto sin grandes dificultades](https://finomik.com/blog/adultos-sin-colchon-emergencia-ahorro)
-- [Casi 1 de cada 5 estudiantes de 15 años no alcanza el nivel básico de competencia financiera](https://finomik.com/blog/alumnado-sin-educacion-financiera-basica)
-- [3.500 millones de adultos en el mundo no tienen conocimientos financieros básicos](https://finomik.com/blog/adultos-sin-conocimientos-financieros-basicos-mundo)
-- [Responder en lugar de releer: hasta un 50% más de recuerdo una semana después](https://finomik.com/blog/aprendizaje-gamificado-retencion-educacion-financiera)
-- [Solo el 33% de los adultos en el mundo tiene competencia financiera básica](https://finomik.com/blog/alfabetizacion-financiera-adultos-mundo-sp-global)
-- [El 88% de los adultos quiere educación financiera obligatoria en secundaria](https://finomik.com/blog/educacion-financiera-colegios-ocde-pisa-2023)
-- [Our new website: the new face of Finomik](https://finomik.com/en/blog/new-website)
-- [Almost half of adults couldn't face an unexpected expense without serious difficulty](https://finomik.com/en/blog/emergency-savings-unexpected-expenses)
-- [Almost 1 in 5 15-year-olds don't reach the baseline level of financial literacy](https://finomik.com/en/blog/students-basic-financial-literacy-pisa)
-- [3.5 billion adults worldwide lack basic financial knowledge](https://finomik.com/en/blog/adults-without-basic-financial-knowledge)
-- [Answer instead of reread: up to 50% more recall one week later](https://finomik.com/en/blog/retrieval-practice-gamified-learning)
-- [Only 33% of adults worldwide have basic financial literacy](https://finomik.com/en/blog/global-adult-financial-literacy-sp)
-- [88% of adults want compulsory financial education in high school](https://finomik.com/en/blog/financial-education-in-schools-support)
+- [Nuestra primera vez en SIMO Educación, en IFEMA Madrid](https://www.finomik.com/blog/finomik-simo-educacion-2026)
+- [30 estados de Estados Unidos ya garantizan una asignatura de finanzas personales](https://www.finomik.com/blog/estados-unidos-asignatura-finanzas-personales)
+- [Una charla de educación financiera con 85 alumnos en Ciudad del Este](https://www.finomik.com/blog/finomik-charla-colegio-intercontinental-del-este)
+- [Finomik llega a las aulas de Paraguay: visitamos el Colegio Bertoni](https://www.finomik.com/blog/finomik-colegio-bertoni-paraguay)
+- [Finomik visita la Embajada de España en Paraguay](https://www.finomik.com/blog/finomik-embajada-espana-paraguay)
+- [Finomik y Ánfora Comunicación: empezamos a trabajar juntos](https://www.finomik.com/blog/finomik-anfora-comunicacion)
+- [Estrenamos web: así es la nueva cara de Finomik](https://www.finomik.com/blog/nueva-web-finomik)
+- [Más de 550.000 alumnos ya han trabajado educación financiera en clase en España](https://www.finomik.com/blog/programa-escolar-educacion-financiera-espana)
+- [Europa ya tiene un mapa de lo que un joven debe saber sobre el dinero](https://www.finomik.com/blog/marco-europeo-competencias-financieras-jovenes)
+- [Solo el 18% de los europeos tiene un nivel alto de cultura financiera](https://www.finomik.com/blog/europeos-cultura-financiera-eurobarometro)
+- [Casi la mitad de los adultos no podría afrontar un imprevisto sin grandes dificultades](https://www.finomik.com/blog/adultos-sin-colchon-emergencia-ahorro)
+- [Casi 1 de cada 5 estudiantes de 15 años no alcanza el nivel básico de competencia financiera](https://www.finomik.com/blog/alumnado-sin-educacion-financiera-basica)
+- [3.500 millones de adultos en el mundo no tienen conocimientos financieros básicos](https://www.finomik.com/blog/adultos-sin-conocimientos-financieros-basicos-mundo)
+- [Responder en lugar de releer: hasta un 50% más de recuerdo una semana después](https://www.finomik.com/blog/aprendizaje-gamificado-retencion-educacion-financiera)
+- [Solo el 33% de los adultos en el mundo tiene competencia financiera básica](https://www.finomik.com/blog/alfabetizacion-financiera-adultos-mundo-sp-global)
+- [El 88% de los adultos quiere educación financiera obligatoria en secundaria](https://www.finomik.com/blog/educacion-financiera-colegios-ocde-pisa-2023)
+- [Our first time at SIMO Educación, at IFEMA Madrid](https://www.finomik.com/en/blog/finomik-simo-educacion-2026)
+- [30 US states now guarantee a personal finance course](https://www.finomik.com/en/blog/us-states-personal-finance-course)
+- [A financial education talk with 85 students in Ciudad del Este](https://www.finomik.com/en/blog/finomik-talk-colegio-intercontinental-del-este)
+- [Finomik reaches classrooms in Paraguay: our visit to Colegio Bertoni](https://www.finomik.com/en/blog/finomik-colegio-bertoni-paraguay)
+- [Finomik visits the Spanish Embassy in Paraguay](https://www.finomik.com/en/blog/finomik-spanish-embassy-paraguay)
+- [Finomik and Ánfora Comunicación: starting to work together](https://www.finomik.com/en/blog/finomik-anfora-comunicacion)
+- [Our new website: the new face of Finomik](https://www.finomik.com/en/blog/new-website)
+- [More than 550,000 students in Spain have already studied financial education in class](https://www.finomik.com/en/blog/school-financial-education-programme-spain)
+- [Europe now has a map of what young people should know about money](https://www.finomik.com/en/blog/eu-financial-competence-framework-youth)
+- [Only 18% of Europeans have a high level of financial literacy](https://www.finomik.com/en/blog/europeans-financial-literacy-eurobarometer)
+- [Almost half of adults couldn't face an unexpected expense without serious difficulty](https://www.finomik.com/en/blog/emergency-savings-unexpected-expenses)
+- [Almost 1 in 5 15-year-olds don't reach the baseline level of financial literacy](https://www.finomik.com/en/blog/students-basic-financial-literacy-pisa)
+- [3.5 billion adults worldwide lack basic financial knowledge](https://www.finomik.com/en/blog/adults-without-basic-financial-knowledge)
+- [Answer instead of reread: up to 50% more recall one week later](https://www.finomik.com/en/blog/retrieval-practice-gamified-learning)
+- [Only 33% of adults worldwide have basic financial literacy](https://www.finomik.com/en/blog/global-adult-financial-literacy-sp)
+- [88% of adults want compulsory financial education in high school](https://www.finomik.com/en/blog/financial-education-in-schools-support)
