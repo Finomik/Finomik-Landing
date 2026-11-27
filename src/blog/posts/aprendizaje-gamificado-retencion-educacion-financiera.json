@@ -13,7 +13,8 @@
   "dato": "+50%",
   "dato_texto": "de recuerdo una semana después al practicar respondiendo preguntas en lugar de releer",
   "fuente": "Roediger y Karpicke, Psychological Science, 2006",
-  "llamada": "Si quieres ver cómo funciona, empezamos con un piloto en tu centro."
+  "llamada": "Si quieres ver cómo funciona, empezamos con un piloto en tu centro.",
+  "titulo_seo": "Responder en vez de releer: hasta un 50% más de recuerdo"
  },
  "en": {
   "slug": "retrieval-practice-gamified-learning",
@@ -24,6 +25,7 @@
   "dato": "+50%",
   "dato_texto": "more recall one week later when practising by answering questions instead of rereading",
   "fuente": "Roediger and Karpicke, Psychological Science, 2006",
-  "llamada": "If you'd like to see how it works, we'll start with a pilot at your school."
+  "llamada": "If you'd like to see how it works, we'll start with a pilot at your school.",
+  "titulo_seo": "Answer instead of reread: up to 50% more recall"
  }
 }

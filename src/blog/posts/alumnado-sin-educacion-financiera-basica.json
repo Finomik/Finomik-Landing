@@ -13,7 +13,8 @@
   "dato": "18%",
   "dato_texto": "de los estudiantes de 15 años no alcanza el nivel básico de competencia financiera (media OCDE)",
   "fuente": "OCDE, PISA 2022 (resultados publicados en 2024)",
-  "llamada": "Finomik ofrece itinerarios estructurados por niveles y edades para que tu alumnado llegue a los 18 años con las herramientas financieras que necesita. Empieza con un grupo piloto."
+  "llamada": "Finomik ofrece itinerarios estructurados por niveles y edades para que tu alumnado llegue a los 18 años con las herramientas financieras que necesita. Empieza con un grupo piloto.",
+  "titulo_seo": "PISA: casi 1 de cada 5 alumnos sin nivel financiero básico"
  },
  "en": {
   "slug": "students-basic-financial-literacy-pisa",
@@ -24,6 +25,7 @@
   "dato": "18%",
   "dato_texto": "of 15-year-old students don't reach the baseline level of financial literacy (OECD average)",
   "fuente": "OECD, PISA 2022 (results published in 2024)",
-  "llamada": "Finomik offers learning paths structured by level and age so your students reach 18 with the financial tools they need. Start with a pilot group."
+  "llamada": "Finomik offers learning paths structured by level and age so your students reach 18 with the financial tools they need. Start with a pilot group.",
+  "titulo_seo": "PISA: almost 1 in 5 students lack basic financial literacy"
  }
 }

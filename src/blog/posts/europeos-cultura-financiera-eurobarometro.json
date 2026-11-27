@@ -1,0 +1,31 @@
+{
+ "id": "europeos-cultura-financiera-eurobarometro",
+ "estado": "publicado",
+ "fecha": "2026-05-14",
+ "destacado": false,
+ "imagen": "",
+ "es": {
+  "slug": "europeos-cultura-financiera-eurobarometro",
+  "titulo": "Solo el 18% de los europeos tiene un nivel alto de cultura financiera",
+  "titulo_seo": "Solo el 18% de los europeos domina las finanzas",
+  "entradilla": "Según el Eurobarómetro de 2023, menos de uno de cada cinco ciudadanos de la Unión Europea tiene un nivel alto de cultura financiera. La propia Comisión Europea lo califica de muy bajo.",
+  "dato": "18%",
+  "dato_texto": "de los ciudadanos de la UE tiene un nivel alto de cultura financiera",
+  "fuente": "Comisión Europea, Eurobarómetro Flash 525 (2023)",
+  "texto": "## Qué dice el Eurobarómetro\n\nEl Eurobarómetro es la encuesta oficial con la que la Comisión Europea pregunta a los ciudadanos de la UE. En 2023 dedicó una edición a medir la cultura financiera: qué saben y cómo actúan las personas con su dinero. El resultado fue que [solo el 18% tiene un nivel alto](https://europa.eu/eurobarometer/surveys/detail/2953).\n\n## Por qué preocupa\n\nEn su [estrategia de educación financiera de septiembre de 2025](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0681), la Comisión recoge además que casi la mitad (49%) de los europeos de 18 a 65 años no tiene ahorros para cubrir tres meses de gastos sin pedir prestado, y que el 16% no tiene ningún ahorro para imprevistos. Según la misma estrategia, los jóvenes están entre los grupos con menos cultura financiera.\n\n## Qué tiene que ver con el colegio\n\nLos adultos de dentro de diez años están hoy en las aulas de Secundaria. Si aprenden a hacer un presupuesto, a ahorrar con un objetivo y a entender el riesgo antes de su primer sueldo, llegan a la vida adulta con ventaja. Por eso en Finomik trabajamos con colegios: es el único lugar por el que pasan todos.",
+  "categoria": "Investigación y datos",
+  "llamada": "¿Quieres que tus alumnos lleguen preparados? Te enseñamos Finomik en 20 minutos."
+ },
+ "en": {
+  "slug": "europeans-financial-literacy-eurobarometer",
+  "titulo": "Only 18% of Europeans have a high level of financial literacy",
+  "titulo_seo": "Only 18% of Europeans are highly financially literate",
+  "entradilla": "According to the 2023 Eurobarometer, fewer than one in five EU citizens have a high level of financial literacy. The European Commission itself describes the level as very low.",
+  "dato": "18%",
+  "dato_texto": "of EU citizens have a high level of financial literacy",
+  "fuente": "European Commission, Flash Eurobarometer 525 (2023)",
+  "texto": "## What the Eurobarometer says\n\nThe Eurobarometer is the official survey the European Commission uses to ask EU citizens about their views. In 2023 one edition measured financial literacy: what people know about money and how they act with it. The result: [only 18% have a high level](https://europa.eu/eurobarometer/surveys/detail/2953).\n\n## Why it matters\n\nIn its [financial literacy strategy of September 2025](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0681), the Commission also notes that almost half (49%) of Europeans aged 18 to 65 do not have enough savings to cover three months of expenses without borrowing, and 16% have no emergency savings at all. According to the same strategy, young people are among the groups with the lowest financial literacy.\n\n## What it has to do with school\n\nThe adults of ten years from now are in secondary classrooms today. If they learn to make a budget, save with a goal and understand risk before their first salary, they start adult life with an advantage. That is why Finomik works with schools: it is the one place everyone goes through.",
+  "categoria": "Research and data",
+  "llamada": "Want your students to be ready? We'll show you Finomik in 20 minutes."
+ }
+}

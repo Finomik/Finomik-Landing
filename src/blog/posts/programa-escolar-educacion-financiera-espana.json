@@ -1,0 +1,31 @@
+{
+ "id": "programa-escolar-educacion-financiera-espana",
+ "estado": "publicado",
+ "fecha": "2026-09-10",
+ "destacado": false,
+ "imagen": "",
+ "es": {
+  "slug": "programa-escolar-educacion-financiera-espana",
+  "titulo": "Más de 550.000 alumnos ya han trabajado educación financiera en clase en España",
+  "titulo_seo": "550.000 alumnos ya estudian educación financiera en España",
+  "entradilla": "El Programa Escolar de Educación Financiera, Finanzas para Todos, es la principal iniciativa pública para llevar las finanzas a las aulas en España. En sus catorce primeras ediciones han participado más de 8.000 docentes y 550.000 alumnos.",
+  "dato": "550.000",
+  "dato_texto": "alumnos han participado en el Programa Escolar de Educación Financiera",
+  "fuente": "Banco de España, nota de prensa del 14 de octubre de 2025",
+  "texto": "## Qué es el programa\n\nEl Programa Escolar de Educación Financiera, Finanzas para Todos, lo impulsan el Banco de España, la CNMV (el organismo que supervisa los mercados de valores) y el Ministerio de Economía. Ofrece materiales gratuitos para trabajar la educación financiera en Secundaria, Bachillerato y Formación Profesional, de forma transversal, en distintas asignaturas.\n\n## Los números\n\nSegún el [Banco de España](https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/25/presbe2025_98.pdf), en las catorce ediciones anteriores participaron más de 8.000 docentes y 550.000 alumnos. Además, el programa organiza un concurso escolar con dos categorías: de 1.º a 3.º de ESO, y de 4.º de ESO, Bachillerato y FP de Grado Medio. Los centros se inscriben en la web de [Finanzas para Todos](https://www.finanzasparatodos.es/participa/profesores).\n\n## Qué aporta Finomik\n\nLos materiales ya existen; el reto es que cada alumno practique. Finomik complementa estos materiales con una plataforma donde cada alumno decide, se equivoca y vuelve a intentarlo: retos, simulador de inversión con monedas virtuales y un panel para que el profesor vea cómo avanza su clase.",
+  "categoria": "Educación financiera",
+  "llamada": "¿Quieres que tus alumnos lleguen preparados? Te enseñamos Finomik en 20 minutos."
+ },
+ "en": {
+  "slug": "school-financial-education-programme-spain",
+  "titulo": "More than 550,000 students in Spain have already studied financial education in class",
+  "titulo_seo": "550,000 students in Spain have studied financial education",
+  "entradilla": "Spain's School Financial Education Programme, Finanzas para Todos, is the main public initiative to bring finance into Spanish classrooms. More than 8,000 teachers and 550,000 students took part in its first fourteen editions.",
+  "dato": "550,000",
+  "dato_texto": "students have taken part in Spain's School Financial Education Programme",
+  "fuente": "Bank of Spain, press release of 14 October 2025",
+  "texto": "## What the programme is\n\nThe School Financial Education Programme, Finanzas para Todos, is run by the Bank of Spain, the CNMV (the Spanish securities regulator) and the Ministry of Economy. It offers free materials to work on financial education in secondary school, upper secondary and vocational training, across different subjects.\n\n## The numbers\n\nAccording to the [Bank of Spain](https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/25/presbe2025_98.pdf), more than 8,000 teachers and 550,000 students took part in its previous fourteen editions. The programme also runs a school competition with two categories by age. Schools sign up on the [Finanzas para Todos](https://www.finanzasparatodos.es/participa/profesores) website.\n\n## What Finomik adds\n\nThe materials already exist; the challenge is getting every student to practise. Finomik complements these materials with a platform where every student decides, makes mistakes and tries again: challenges, an investment simulator with virtual coins and a dashboard for teachers to see how their class is progressing.",
+  "categoria": "Financial education",
+  "llamada": "Want your students to be ready? We'll show you Finomik in 20 minutes."
+ }
+}

@@ -46,24 +46,24 @@ SLUGS = {
 FUENTE = {"avisolegal": "aviso-legal"}  # nombre del archivo de contenido cuando no coincide con la clave
 
 META = {
-    "index": {"es": ("Finomik · Educación financiera para colegios", "Finomik prepara a tus alumnos para las decisiones de la vida adulta con retos, simulación e IA. Y tú lo ves todo desde tu panel."),
-              "en": ("Finomik · Financial education for schools", "Finomik prepares your students for the decisions of adult life with challenges, simulation and AI. And you see it all from your dashboard.")},
-    "alumnos": {"es": ("Para alumnos · Finomik", "Así aprenden tus alumnos en Finomik: su camino, píldoras, retos, simulador de inversión, actualidad y avatar. Con Finny, su tutor con IA."),
-                "en": ("For students · Finomik", "How your students learn with Finomik: their path, short lessons, challenges, investment simulator, news and avatar. With Finny, their AI tutor.")},
-    "profesores": {"es": ("Para profesores · Finomik", "Da tú la clase o deja que Finomik explique. Sigue a cada alumno, decide qué contenido ve tu clase y descarga exámenes en Word."),
-                   "en": ("For teachers · Finomik", "Teach the class yourself or let Finomik explain. Track every student, decide what your class sees and download exams in Word.")},
-    "programas": {"es": ("Programas · Finomik", "Cinco programas de educación financiera para Secundaria (Vida adulta, Inversión, Emprendimiento, Economía y General), de 12, 24 o 36 horas, adaptados a tu país."),
-                  "en": ("Programmes · Finomik", "Five financial education programmes for secondary schools (Adult life, Investing, Entrepreneurship, Economics and General), of 12, 24 or 36 hours, adapted to your country.")},
-    "porque": {"es": ("Por qué Finomik · Educación financiera para colegios", "Por qué la educación financiera importa en el colegio y en qué se diferencia Finomik de un libro de texto, una charla o una app."),
-               "en": ("Why Finomik · Financial education for schools", "Why financial education matters at school, and how Finomik differs from a textbook, a one-off talk or an app.")},
+    "index": {"es": ("Plataforma de educación financiera para colegios · Finomik", "Plataforma gamificada de educación financiera para colegios: tus alumnos aprenden con retos, simulación e IA, y tú lo ves todo desde tu panel."),
+              "en": ("Financial literacy platform for schools · Finomik", "Gamified financial literacy platform for schools: students learn through challenges, simulation and AI, and you see it all from your dashboard.")},
+    "alumnos": {"es": ("Educación financiera para adolescentes · Finomik", "Así aprenden tus alumnos en Finomik: su camino, píldoras, retos, simulador de inversión, actualidad y avatar. Con Finny, su tutor con IA."),
+                "en": ("Financial literacy for high school students · Finomik", "How your students learn with Finomik: their path, short lessons, challenges, investment simulator, news and avatar. With Finny, their AI tutor.")},
+    "profesores": {"es": ("Actividades de educación financiera para tu clase · Finomik", "Da tú la clase o deja que Finomik explique. Sigue a cada alumno, decide qué contenido ve tu clase y descarga exámenes en Word."),
+                   "en": ("Financial literacy activities for your class · Finomik", "Teach the class yourself or let Finomik explain. Track every student, decide what your class sees and download exams in Word.")},
+    "programas": {"es": ("Programas de educación financiera para Secundaria · Finomik", "Cinco programas de educación financiera para adolescentes de 14 a 17 años (Vida adulta, Inversión, Emprendimiento, Economía y General), de 12, 24 o 36 horas."),
+                  "en": ("Financial literacy curriculum for high schools · Finomik", "Five financial literacy programmes for teens aged 14 to 17 (Adult life, Investing, Entrepreneurship, Economics and General), of 12, 24 or 36 hours.")},
+    "porque": {"es": ("Por qué educación financiera en el colegio · Finomik", "Por qué la educación financiera importa en el colegio y en qué se diferencia Finomik de un libro de texto, una charla o una app."),
+               "en": ("Why financial literacy matters at school · Finomik", "Why financial education matters at school, and how Finomik differs from a textbook, a one-off talk or an app.")},
     "blog": {"es": ("Blog de educación financiera · Finomik", "Ideas para el aula, datos sobre educación financiera y novedades de Finomik."),
-             "en": ("Financial education blog · Finomik", "Classroom ideas, data on financial education and news from Finomik.")},
-    "demo": {"es": ("Pide una demo · Finomik", "Te enseñamos Finomik en 20 minutos con un caso de tu colegio. Sin compromiso."),
-             "en": ("Book a demo · Finomik", "We'll show you Finomik in 20 minutes with a case from your school. No commitment.")},
+             "en": ("Financial literacy blog · Finomik", "Classroom ideas, data on financial education in schools and news from Finomik, the financial education platform.")},
+    "demo": {"es": ("Pide una demo de educación financiera · Finomik", "Te enseñamos Finomik en 20 minutos con un caso de tu colegio. Sin compromiso."),
+             "en": ("Book a financial literacy demo · Finomik", "We'll show you Finomik in 20 minutes with a case from your school. No commitment.")},
     "bancos": {"es": ("Finomik para entidades financieras", "Finomik integra la educación financiera en la relación entre el banco y sus clientes: clientes mejor educados, decisiones más sólidas."),
                "en": ("Finomik for financial institutions", "Finomik brings financial education into the relationship between a bank and its clients: better-educated clients, stronger decisions.")},
-    "nosotros": {"es": ("Nosotros · Finomik", "Quiénes somos, nuestra historia, misión y visión. Finomik nació para que ningún joven llegue a la vida adulta sin saber decidir sobre su dinero."),
-                 "en": ("About us · Finomik", "Who we are, our story, mission and vision. Finomik was born so that no young person reaches adult life without knowing how to make decisions about money.")},
+    "nosotros": {"es": ("Quiénes somos: el equipo de Finomik", "Quiénes somos, nuestra historia, misión y visión. Finomik nació para que ningún joven llegue a la vida adulta sin saber decidir sobre su dinero."),
+                 "en": ("About us: the team behind Finomik", "Who we are, our story, mission and vision. Finomik was born so that no young person reaches adult life without knowing how to make decisions about money.")},
     "avisolegal": {"es": ("Aviso legal · Finomik", "Aviso legal y condiciones de uso del sitio web de Finomik."),
                    "en": ("Legal notice · Finomik", "Legal notice and terms of use of the Finomik website.")},
     "privacidad": {"es": ("Política de privacidad · Finomik", "Cómo trata Finomik los datos personales en su sitio web."),
@@ -120,6 +120,27 @@ ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "Finomik", "url":
 WEBSITE = {"@type": "WebSite", "@id": SITE + "/#web", "url": SITE + "/", "name": "Finomik", "inLanguage": ["es", "en"], "publisher": {"@id": SITE + "/#org"}}
 APP = {"@type": "SoftwareApplication", "name": "Finomik", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "url": SITE + "/", "publisher": {"@id": SITE + "/#org"},
        "description": "Plataforma de educación financiera para colegios: retos, simulador de inversión, tutor con IA y panel del profesor."}
+
+# Los cinco programas como cursos (datos estructurados de la página Programas)
+PROGRAMAS_LD = {
+    "es": [("Vida adulta", "Sueldo, presupuesto, contratos e impuestos: las primeras decisiones de la vida independiente."),
+           ("Inversión", "Ahorro, riesgo y mercados, practicados en un simulador de inversión con monedas virtuales."),
+           ("Emprendimiento", "De la idea de negocio a un plan con números."),
+           ("Economía", "El temario de Economía de Secundaria, con práctica real."),
+           ("General", "Lo esencial de los demás programas, igual en cualquier país.")],
+    "en": [("Adult life", "Salary, budget, contracts and taxes: the first decisions of independent life."),
+           ("Investing", "Saving, risk and markets, practised in an investment simulator with virtual coins."),
+           ("Entrepreneurship", "From a business idea to a plan with numbers."),
+           ("Economics", "The secondary school Economics syllabus, with real practice."),
+           ("General", "The essentials of the other programmes, the same in any country.")]}
+CURSOS = {lang: {"@type": "ItemList", "name": "Programas de educación financiera de Finomik" if lang == "es" else "Finomik financial education programmes",
+                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Course", "name": n, "description": d, "inLanguage": lang,
+                     "educationalLevel": "Secundaria, 14-17 años" if lang == "es" else "Secondary school, ages 14-17",
+                     "provider": {"@id": SITE + "/#org"}}} for i, (n, d) in enumerate(PROGRAMAS_LD[lang])]} for lang in ("es", "en")}
+
+# Autor de los artículos del blog
+AUTOR = {lang: {"@type": "Person", "@id": SITE + "/#miquel-ferrer", "name": "Miquel Ferrer", "jobTitle": "CFO y COO" if lang == "es" else "CFO and COO",
+                "image": SITE + "/media/equipo/miquel-ferrer.webp", "url": SITE + ("/sobre-nosotros" if lang == "es" else "/en/about"), "worksFor": {"@id": SITE + "/#org"}} for lang in ("es", "en")}
 
 
 def faq_ld(body):
@@ -232,7 +253,7 @@ def page(key, lang, body, title=None, desc=None, ld=(), path=None, alt=None, og_
 for key in ["index", "alumnos", "profesores", "programas", "demo", "bancos", "nosotros", "avisolegal", "privacidad", "cookies"]:
     for lang in LANGS:
         body = fill((SRC / "paginas" / lang / f"{FUENTE.get(key, key)}.html").read_text(encoding="utf-8"), lang)
-        ld = [APP] if key == "index" else [faq_ld(body)] if key == "demo" else []
+        ld = [APP, faq_ld(body)] if key == "index" else [faq_ld(body)] if key == "demo" else [faq_ld(body), CURSOS[lang]] if key == "programas" else []
         page(key, lang, body, ld=ld)
     SITEMAP.append((url(key, "es"), url(key, "en")))
 
@@ -324,7 +345,7 @@ def cargar_posts():
             palabras = len(re.findall(r"\w+", d.get("entradilla", "") + " " + d.get("texto", "")))
             lst.append({"id": x["id"], "slug": d["slug"], "other": x[o]["slug"], "date": x["fecha"], "cat": d.get("categoria", ""), "title": d["titulo"],
                         "intro": d.get("entradilla", ""), "html": md_html(d.get("texto", "")), "stat": d.get("dato") or None, "statLabel": d.get("dato_texto", ""),
-                        "source": d.get("fuente", ""), "cta": d.get("llamada", ""), "img": x.get("imagen", ""), "read": f"{max(1, round(palabras / 200))} min",
+                        "source": d.get("fuente", ""), "cta": d.get("llamada", ""), "seo_title": d.get("titulo_seo", ""), "img": x.get("imagen", ""), "read": f"{max(1, round(palabras / 200))} min",
                         "draft": x.get("estado") == "borrador"})
         res[lang] = lst
     return res
@@ -354,7 +375,7 @@ for lang in LANGS:
     t, P = T[lang], POSTS[lang]
     f = P[0]
     intro = f["intro"] if len(f["intro"]) <= 220 else f["intro"][: f["intro"].rfind(" ", 0, 220)] + "…"
-    art = f'<b>{esc(f["stat"])}</b><small>{esc(f["statLabel"])}</small>' if f.get("stat") else '<img src="/media/logo-blanco.png" alt="">'
+    art = f'<b>{esc(f["stat"])}</b><small>{esc(f["statLabel"])}</small>' if f.get("stat") else '<img src="/media/logo-blanco.png" alt="" width="303" height="96" style="height:auto">'
     feat = (f'<a class="feat" href="{purl(f, lang)}"><div><span class="pcat">{esc(f["cat"])}</span><h2>{esc(f["title"])}</h2><p>{esc(intro)}</p>'
             f'<span class="pmeta">{fecha(f["date"], lang)} · {esc(f["read"])} {t["read"]}</span><span class="more" style="color:#fff">{t["readmore"]}</span></div><div class="feat-art" aria-hidden="true">{art}</div></a>')
     cats = list(dict.fromkeys(p["cat"] for p in P[1:]))
@@ -369,13 +390,15 @@ for lang in LANGS:
         cta = f'<div class="post-cta"><p>{esc(p["cta"])}</p><a class="btn btn-gold" href="{url("demo", lang)}">{CTA[lang]}</a></div>' if p.get("cta") else ""
         rel = [x for x in P if x["slug"] != p["slug"]][:3]
         body = (f'<article class="post-wrap" id="post">{borrador}<a class="back" href="{url("blog", lang)}">{t["back"]}</a>'
-                f'<p class="pmeta" style="margin-top:28px"><span class="pcat">{esc(p["cat"])}</span> <time datetime="{p["date"]}">{fecha(p["date"], lang)}</time> · {esc(p["read"])} {t["read"]}</p>'
+                f'<p class="pmeta" style="margin-top:28px"><span class="pcat">{esc(p["cat"])}</span> <time datetime="{p["date"]}">{fecha(p["date"], lang)}</time> · {esc(p["read"])} {t["read"]} · {"Por" if lang == "es" else "By"} <a href="{url("nosotros", lang)}" rel="author" style="white-space:nowrap">Miquel Ferrer</a></p>'
                 f'<h1>{esc(p["title"])}</h1>{portada}{stat}<p class="intro">{esc(p["intro"])}</p>{secs}{cta}</article>\n'
                 f'<section class="sec"><div class="wrap"><p class="eyebrow"><i></i>{t["keep"]}</p><div class="posts" id="related" style="margin-top:22px">{"".join(card(x, lang) for x in rel)}</div></div></section>')
         ld = {"@type": "BlogPosting", "headline": p["title"], "description": p["intro"], "datePublished": p["date"], "inLanguage": lang, "image": SITE + (f"/og/{lang}-{p['slug']}.jpg" if (PUB / "og" / f"{lang}-{p['slug']}.jpg").exists() else f"/og-{lang}.jpg"),
-              "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + purl(p, lang)}
+              "author": AUTOR[lang], "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + purl(p, lang)}
         alt = url("blog", "en" if lang == "es" else "es") + "/" + other_slug(p, lang)
-        page("articulo", lang, body, title=f'{p["title"]} · Finomik', desc=p["intro"][:155], ld=[ld], path=purl(p, lang), alt=alt, og_type="article", og_img=(f"/og/{lang}-{p['slug']}.jpg" if (PUB / "og" / f"{lang}-{p['slug']}.jpg").exists() else None))
+        base = p["seo_title"] or p["title"]
+        desc = p["intro"] if len(p["intro"]) <= 155 else p["intro"][: p["intro"].rfind(" ", 0, 154)].rstrip(",;:") + "…"
+        page("articulo", lang, body, title=base + " · Finomik" if len(base) <= 50 else base, desc=desc, ld=[ld], path=purl(p, lang), alt=alt, og_type="article", og_img=(f"/og/{lang}-{p['slug']}.jpg" if (PUB / "og" / f"{lang}-{p['slug']}.jpg").exists() else None))
 SITEMAP.append((url("blog", "es"), url("blog", "en")))
 for p in POSTS["es"]:
     SITEMAP.append((purl(p, "es"), url("blog", "en") + "/" + p["other"]))

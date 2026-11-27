@@ -13,7 +13,8 @@
   "dato": "45%",
   "dato_texto": "de los adultos en economías en desarrollo no podría conseguir dinero para una emergencia en 30 días sin grandes dificultades",
   "fuente": "Banco Mundial, Global Findex 2021",
-  "llamada": "Finomik incluye módulos específicos sobre ahorro, presupuesto y resiliencia financiera, diseñados para crear hábitos desde la adolescencia. Empieza con un piloto en tu centro."
+  "llamada": "Finomik incluye módulos específicos sobre ahorro, presupuesto y resiliencia financiera, diseñados para crear hábitos desde la adolescencia. Empieza con un piloto en tu centro.",
+  "titulo_seo": "Casi la mitad de los adultos, en apuros ante un imprevisto"
  },
  "en": {
   "slug": "emergency-savings-unexpected-expenses",
@@ -24,6 +25,7 @@
   "dato": "45%",
   "dato_texto": "of adults in developing economies could not get money for an emergency within 30 days without much difficulty",
   "fuente": "World Bank, Global Findex 2021",
-  "llamada": "Finomik includes dedicated modules on saving, budgeting and financial resilience, designed to build habits from the teenage years. Start with a pilot at your school."
+  "llamada": "Finomik includes dedicated modules on saving, budgeting and financial resilience, designed to build habits from the teenage years. Start with a pilot at your school.",
+  "titulo_seo": "Almost half of adults struggle with unexpected expenses"
  }
 }

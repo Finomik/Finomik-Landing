@@ -1075,3 +1075,15 @@ svg.i { width:1em; height:1em; fill:none; stroke:currentColor; stroke-width:2; s
 .ts-nums.one .ts-num p:not(.n) { font-size:clamp(17px,1.5vw,21px); font-weight:800; max-width:16rem; }
 @media (max-width:900px) { .ts-nums.one { grid-template-columns:minmax(0,1fr); } }
 @media (max-width:520px) { .ts-nums.one .ts-num { flex-direction:column; align-items:flex-start; } }
+/* Texto de los cinco programas (página Programas) */
+.prog-list h3 { font-weight:800; font-size:20px; margin:28px 0 8px; } .prog-list h3:first-child { margin-top:0; }
+.prog-list p { color:var(--ink); line-height:1.65; font-weight:500; max-width:62ch; }
+/* Aviso "Pulsa aquí" en las maquetas interactivas (assets/pulsa.js) */
+.pulsa { position:absolute; z-index:40; pointer-events:none; display:inline-flex; align-items:center; gap:6px; background:#F5C518; color:#0B3064; font:800 12px/1 Montserrat, sans-serif; padding:7px 11px; border-radius:999px; box-shadow:0 8px 20px rgba(11,48,100,.28); white-space:nowrap; transform:translate(-50%,-100%); opacity:0; transition:opacity .3s; }
+.pulsa.ver { opacity:1; animation:pulsa-b 1.6s ease-in-out infinite; }
+.pulsa::after { content:""; position:absolute; left:50%; bottom:-4px; width:9px; height:9px; background:#F5C518; transform:translateX(-50%) rotate(45deg); }
+.pulsa.abajo { transform:translate(-50%,0); } .pulsa.abajo::after { top:-4px; bottom:auto; }
+.pulsa-on { animation:pulsa-r 1.6s ease-out infinite; }
+@keyframes pulsa-b { 0%,100% { translate:0 0; } 50% { translate:0 -4px; } }
+@keyframes pulsa-r { 0% { box-shadow:0 0 0 0 rgba(245,197,24,.75); } 100% { box-shadow:0 0 0 12px rgba(245,197,24,0); } }
+@media (prefers-reduced-motion: reduce) { .pulsa.ver, .pulsa-on { animation:none; } .pulsa-on { box-shadow:0 0 0 3px #F5C518; } }

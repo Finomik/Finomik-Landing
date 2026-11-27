@@ -1,5 +1,5 @@
 #!/bin/sh
-# Sube la web al repositorio de GitHub (finomik215-mj/Finomik-Landing). Vercel la publica sola al recibir los cambios.
+# Sube la web al repositorio de GitHub (Finomik/Finomik-Landing). Vercel la publica sola al recibir los cambios.
 #   sh herramientas/subir-github.sh            -> rama main: se publica en finomik.com
 #   sh herramientas/subir-github.sh web-nueva  -> otra rama: Vercel crea una vista previa sin tocar finomik.com
 # La copia de trabajo de git vive en ~/FinomikLocal/Finomik-Landing (fuera de iCloud, que estropea git).
@@ -12,7 +12,7 @@ if [ -x "$HOME/.finomik/sincronizar-web.sh" ]; then
   "$HOME/.finomik/sincronizar-web.sh" || { echo "No se ha podido sincronizar la web con el servidor. No se publica."; exit 1; }
 fi
 python3 build.py
-[ -d "$REPO/.git" ] || gh repo clone finomik215-mj/Finomik-Landing "$REPO"
+[ -d "$REPO/.git" ] || gh repo clone Finomik/Finomik-Landing "$REPO"
 cd "$REPO"
 git fetch -q origin
 if git show-ref --verify --quiet "refs/remotes/origin/$RAMA"; then git checkout -q -B "$RAMA" "origin/$RAMA"; else git checkout -q -B "$RAMA" origin/main; fi

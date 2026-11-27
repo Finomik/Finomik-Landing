@@ -1,7 +1,7 @@
 {
  "name": "Finomik",
  "short_name": "Finomik",
- "description": "Finomik prepara a tus alumnos para las decisiones de la vida adulta con retos, simulación e IA. Y tú lo ves todo desde tu panel.",
+ "description": "Plataforma gamificada de educación financiera para colegios: tus alumnos aprenden con retos, simulación e IA, y tú lo ves todo desde tu panel.",
  "start_url": "/",
  "display": "browser",
  "background_color": "#ffffff",
