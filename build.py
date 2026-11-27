@@ -359,11 +359,35 @@ purl = lambda p, lang: url("blog", lang) + "/" + p["slug"]
 other_slug = lambda p, lang: p["other"]
 
 
+def medidas(src):
+    """' width="..." height="..."' de una imagen de public/ (webp o png), para que la página no salte al cargar."""
+    import struct
+    try:
+        b = (PUB / str(src).split("?")[0].lstrip("/")).read_bytes()[:40]
+        if b[:4] == b"\x89PNG":
+            w, h = struct.unpack(">II", b[16:24])
+        elif b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+            t = b[12:16]
+            if t == b"VP8 ":
+                w, h = struct.unpack("<HH", b[26:30]); w, h = w & 0x3FFF, h & 0x3FFF
+            elif t == b"VP8L":
+                n = int.from_bytes(b[21:25], "little"); w, h = (n & 0x3FFF) + 1, ((n >> 14) & 0x3FFF) + 1
+            elif t == b"VP8X":
+                w, h = int.from_bytes(b[24:27], "little") + 1, int.from_bytes(b[27:30], "little") + 1
+            else:
+                return ""
+        else:
+            return ""
+        return f' width="{w}" height="{h}"'
+    except (OSError, struct.error, ValueError):
+        return ""
+
+
 def card(p, lang):
     t = T[lang]
     stat = f'<span class="pstat">{esc(p["stat"])}</span>' if p.get("stat") else ""
     intro = p["intro"] if len(p["intro"]) <= 160 else p["intro"][: p["intro"].rfind(" ", 0, 160)] + "…"
-    thumb = f'<img class="post-thumb" src="{esc(p["img"])}" alt="" loading="lazy">' if p.get("img") else ""
+    thumb = f'<img class="post-thumb" src="{esc(p["img"])}" alt=""{medidas(p["img"])} loading="lazy">' if p.get("img") else ""
     return (f'<a class="post" href="{purl(p, lang)}" data-c="{esc(p["cat"])}">{thumb}<div class="post-top"><span class="pcat">{esc(p["cat"])}</span>{stat}</div>'
             f'<h3>{esc(p["title"])}</h3><p>{esc(intro)}</p><span class="pmeta">{fecha(p["date"], lang)} · {esc(p["read"])} {t["read"]}</span></a>')
 
@@ -384,7 +408,7 @@ for lang in LANGS:
     page("blog", lang, body, ld=[{"@type": "Blog", "name": "Blog de Finomik" if lang == "es" else "Finomik blog", "url": SITE + url("blog", lang), "publisher": {"@id": SITE + "/#org"}}])
     for p in P:
         secs = p["html"]
-        portada = f'<img class="post-img" src="{esc(p["img"])}" alt="">' if p.get("img") else ""
+        portada = f'<img class="post-img" src="{esc(p["img"])}" alt="{esc(p["title"])}"{medidas(p["img"])}>' if p.get("img") else ""
         borrador = '<p class="draft-tag">BORRADOR · vista previa</p>' if p.get("draft") else ""
         stat = (f'<div class="statbox"><b>{esc(p["stat"])}</b><span>{esc(p["statLabel"])}</span><small>{t["source"]}: {esc(p["source"])}</small></div>' if p.get("stat") else "")
         cta = f'<div class="post-cta"><p>{esc(p["cta"])}</p><a class="btn btn-gold" href="{url("demo", lang)}">{CTA[lang]}</a></div>' if p.get("cta") else ""

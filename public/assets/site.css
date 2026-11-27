@@ -1087,3 +1087,6 @@ svg.i { width:1em; height:1em; fill:none; stroke:currentColor; stroke-width:2; s
 @keyframes pulsa-b { 0%,100% { translate:0 0; } 50% { translate:0 -4px; } }
 @keyframes pulsa-r { 0% { box-shadow:0 0 0 0 rgba(245,197,24,.75); } 100% { box-shadow:0 0 0 12px rgba(245,197,24,0); } }
 @media (prefers-reduced-motion: reduce) { .pulsa.ver, .pulsa-on { animation:none; } .pulsa-on { box-shadow:0 0 0 3px #F5C518; } }
+
+/* fotos del blog con ancho y alto (build.py, medidas): la altura la pone el navegador */
+.post-img, .post-thumb { height:auto; }
