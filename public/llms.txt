@@ -4,10 +4,10 @@
 
 ## Páginas principales (español)
 
-- [Plataforma de educación financiera para colegios · Finomik](https://www.finomik.com/): Finomik prepara a tus alumnos para las decisiones de la vida adulta con retos, simulación e IA. Y tú lo ves todo desde tu panel.
-- [Educación financiera para alumnos de Secundaria · Finomik](https://www.finomik.com/alumnos): Así aprenden tus alumnos en Finomik: su camino, píldoras, retos, simulador de inversión, actualidad y avatar. Con Finny, su tutor con IA.
-- [Educación financiera en clase, para profesores · Finomik](https://www.finomik.com/profesores): Da tú la clase o deja que Finomik explique. Sigue a cada alumno, decide qué contenido ve tu clase y descarga exámenes en Word.
-- [Programas de educación financiera para Secundaria · Finomik](https://www.finomik.com/programas): Cinco programas de educación financiera para Secundaria (Vida adulta, Inversión, Emprendimiento, Economía y General), de 12, 24 o 36 horas, adaptados a tu país.
+- [Plataforma de educación financiera para colegios · Finomik](https://www.finomik.com/): Plataforma gamificada de educación financiera para colegios: tus alumnos aprenden con retos, simulación e IA, y tú lo ves todo desde tu panel.
+- [Educación financiera para adolescentes · Finomik](https://www.finomik.com/alumnos): Así aprenden tus alumnos en Finomik: su camino, píldoras, retos, simulador de inversión, actualidad y avatar. Con Finny, su tutor con IA.
+- [Actividades de educación financiera para tu clase · Finomik](https://www.finomik.com/profesores): Da tú la clase o deja que Finomik explique. Sigue a cada alumno, decide qué contenido ve tu clase y descarga exámenes en Word.
+- [Programas de educación financiera para Secundaria · Finomik](https://www.finomik.com/programas): Cinco programas de educación financiera para adolescentes de 14 a 17 años (Vida adulta, Inversión, Emprendimiento, Economía y General), de 12, 24 o 36 horas.
 - [Por qué educación financiera en el colegio · Finomik](https://www.finomik.com/por-que-finomik): Por qué la educación financiera importa en el colegio y en qué se diferencia Finomik de un libro de texto, una charla o una app.
 - [Pide una demo de educación financiera · Finomik](https://www.finomik.com/demo): Te enseñamos Finomik en 20 minutos con un caso de tu colegio. Sin compromiso.
 - [Finomik para entidades financieras](https://www.finomik.com/bancos): Finomik integra la educación financiera en la relación entre el banco y sus clientes: clientes mejor educados, decisiones más sólidas.
@@ -15,12 +15,12 @@
 
 ## Main pages (English)
 
-- [Financial education platform for schools · Finomik](https://www.finomik.com/en): Finomik prepares your students for the decisions of adult life with challenges, simulation and AI. And you see it all from your dashboard.
-- [Financial education for secondary students · Finomik](https://www.finomik.com/en/students): How your students learn with Finomik: their path, short lessons, challenges, investment simulator, news and avatar. With Finny, their AI tutor.
-- [Teach financial education in class · Finomik](https://www.finomik.com/en/teachers): Teach the class yourself or let Finomik explain. Track every student, decide what your class sees and download exams in Word.
-- [Financial education programmes for schools · Finomik](https://www.finomik.com/en/programmes): Five financial education programmes for secondary schools (Adult life, Investing, Entrepreneurship, Economics and General), of 12, 24 or 36 hours.
-- [Why financial education at school · Finomik](https://www.finomik.com/en/why-finomik): Why financial education matters at school, and how Finomik differs from a textbook, a one-off talk or an app.
-- [Book a financial education demo · Finomik](https://www.finomik.com/en/demo): We'll show you Finomik in 20 minutes with a case from your school. No commitment.
+- [Financial literacy platform for schools · Finomik](https://www.finomik.com/en): Gamified financial literacy platform for schools: students learn through challenges, simulation and AI, and you see it all from your dashboard.
+- [Financial literacy for high school students · Finomik](https://www.finomik.com/en/students): How your students learn with Finomik: their path, short lessons, challenges, investment simulator, news and avatar. With Finny, their AI tutor.
+- [Financial literacy activities for your class · Finomik](https://www.finomik.com/en/teachers): Teach the class yourself or let Finomik explain. Track every student, decide what your class sees and download exams in Word.
+- [Financial literacy curriculum for high schools · Finomik](https://www.finomik.com/en/programmes): Five financial literacy programmes for teens aged 14 to 17 (Adult life, Investing, Entrepreneurship, Economics and General), of 12, 24 or 36 hours.
+- [Why financial literacy matters at school · Finomik](https://www.finomik.com/en/why-finomik): Why financial education matters at school, and how Finomik differs from a textbook, a one-off talk or an app.
+- [Book a financial literacy demo · Finomik](https://www.finomik.com/en/demo): We'll show you Finomik in 20 minutes with a case from your school. No commitment.
 
 ## Blog
 
